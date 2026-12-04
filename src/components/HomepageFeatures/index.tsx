@@ -12,6 +12,7 @@ const FeatureList: FeatureItem[] = [
     title: "Quem sou eu?",
     icon: "",
     description: [
+      "Meu nome é Igor",
       "Desenvolvedor fullstack com 6+ anos de experiência, especializado em .NET (C#) e React/Next.js",
       "Forte atuação em APIs RESTful, microsserviços escaláveis e mensageria assíncrona (RabbitMQ)",
       "Experiência com CI/CD, versionamento semântico, testes automatizados e observabilidade com Application Insights e Serilog",
@@ -30,17 +31,17 @@ const FeatureList: FeatureItem[] = [
       "Arquitetura com foco em Clean Code, SOLID e DDD",
     ],
   },
-  {
-    title: "O que faço atualmente",
-    icon: "",
-    description: [
-      "Backend com .NET 6/7/8, arquitetura limpa e escalabilidade horizontal",
-      "Frontends com Next.js, TypeScript e Tailwind CSS",
-      "Integrações via REST, mensageria, OAuth 2.0 e JWT",
-      "Automação de pipelines com foco em deploys contínuos e observabilidade",
-      "Estudando arquitetura hexagonal, containers e performance",
-    ],
-  },
+  // {
+  //   title: "O que faço atualmente",
+  //   icon: "",
+  //   description: [
+  //     "Backend com .NET 6/7/8, arquitetura limpa e escalabilidade horizontal",
+  //     "Frontends com Next.js, TypeScript e Tailwind CSS",
+  //     "Integrações via REST, mensageria, OAuth 2.0 e JWT",
+  //     "Automação de pipelines com foco em deploys contínuos e observabilidade",
+  //     "Estudando arquitetura hexagonal, containers e performance",
+  //   ],
+  //},
 ];
 
 function Feature({ title, icon, description }: FeatureItem) {

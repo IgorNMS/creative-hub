@@ -16,15 +16,10 @@ function HomepageHeader() {
     <header className={clsx("hero hero--black", styles.heroBanner)}>
       <Background>
         <div className="container">
-          <h3 className="hero__title">
-            <Translate description="The homepage to present myself">
-              Quem sou eu?
-            </Translate>
-          </h3>
           <p className="hero__subtitle">
             <Translate>
-              Um dev Fullstack | .NET & Next.js | APIs escaláveis,
-              microsserviços e CI/CD com Azure DevOps
+              Bem vindo ao meu pequeno espaço na internet, onde compartilho meus projetos e experiências. 
+              Sinta-se à vontade para explorar e conhecer mais sobre meu trabalho!
             </Translate>
           </p>
         </div>
