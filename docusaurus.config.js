@@ -21,7 +21,10 @@ const config = {
     apiLink: process.env.API_LINK,
     linkRedirect: process.env.LINK_REDIRECT,
   },
-  plugins: ["docusaurus2-dotenv", tailwindPlugin],
+  plugins: [
+    ["docusaurus-plugin-dotenv", { path: "./.env", systemvars: true }],
+    tailwindPlugin
+  ],
   presets: [
     [
       "classic",
