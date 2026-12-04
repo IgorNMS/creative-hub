@@ -90,11 +90,7 @@ const config = {
             items: [
               {
                 label: "Instagram",
-                href: "https://www.instagram.com/igor.s.n.m/",
-              },
-              {
-                label: "Discord",
-                href: "https://discord.gg/g8XZgdejXc",
+                href: "https://www.instagram.com/igo.nm/",
               },
               {
                 label: "Twitter",

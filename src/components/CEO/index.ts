@@ -11,8 +11,8 @@ export default function CEO() {
     async function registrarAcesso() {
       try {
         const res = await axios.get("https://api.ipify.org/?format=json");
-        const link = customFields.apiLink;
-        const key = customFields.secToken;
+        const link = customFields?.apiLink;
+        const key = customFields?.secToken;
 
         if (link && key && res?.data?.ip) {
           await axios.get(`${link}/${key}/${res.data.ip}`);
